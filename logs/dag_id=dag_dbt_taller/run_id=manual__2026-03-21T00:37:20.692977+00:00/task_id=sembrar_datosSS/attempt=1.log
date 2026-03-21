@@ -1,0 +1,41 @@
+[2026-03-21T00:37:25.945+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: dag_dbt_taller.sembrar_datosSS manual__2026-03-21T00:37:20.692977+00:00 [queued]>
+[2026-03-21T00:37:25.979+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: dag_dbt_taller.sembrar_datosSS manual__2026-03-21T00:37:20.692977+00:00 [queued]>
+[2026-03-21T00:37:25.984+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-21T00:37:26.034+0000] {taskinstance.py:2191} INFO - Executing <Task(_PythonDecoratedOperator): sembrar_datosSS> on 2026-03-21 00:37:20.692977+00:00
+[2026-03-21T00:37:26.042+0000] {standard_task_runner.py:60} INFO - Started process 225 to run task
+[2026-03-21T00:37:26.052+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'dag_dbt_taller', 'sembrar_datosSS', 'manual__2026-03-21T00:37:20.692977+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/dag_dbt_taller.py', '--cfg-path', '/tmp/tmpy5e_3ihg']
+[2026-03-21T00:37:26.056+0000] {standard_task_runner.py:88} INFO - Job 3: Subtask sembrar_datosSS
+[2026-03-21T00:37:26.085+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.8/site-packages/***/settings.py:194 DeprecationWarning: The sql_alchemy_conn option in [core] has been moved to the sql_alchemy_conn option in [database] - the old setting has been used, but please update your config.
+[2026-03-21T00:37:26.152+0000] {task_command.py:423} INFO - Running <TaskInstance: dag_dbt_taller.sembrar_datosSS manual__2026-03-21T00:37:20.692977+00:00 [running]> on host 4c3b329b72e6
+[2026-03-21T00:37:26.300+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='dag_dbt_taller' AIRFLOW_CTX_TASK_ID='sembrar_datosSS' AIRFLOW_CTX_EXECUTION_DATE='2026-03-21T00:37:20.692977+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-21T00:37:20.692977+00:00'
+[2026-03-21T00:37:26.304+0000] {logging_mixin.py:188} INFO - Ejecutando: dbt seed en /opt/***/dbt/proyecto_unl
+[2026-03-21T00:37:35.288+0000] {logging_mixin.py:188} INFO - Éxito:
+00:37:29  Running with dbt=1.9.0-b2
+00:37:30  Registered adapter: postgres=1.8.2
+00:37:31  [WARNING]: Did not find matching node for patch with name 'my_second_dbt_model' in the 'models' section of file 'models/example/schema.yml'
+00:37:31  [WARNING]: Did not find matching node for patch with name 'my_first_dbt_model' in the 'models' section of file 'models/example/schema.yml'
+00:37:31  [WARNING]: Test 'test.proyecto_unl.unique_my_second_dbt_model_id.57a0f8c493' (models/example/schema.yml) depends on a node named 'my_second_dbt_model' in package '' which was not found
+00:37:31  [WARNING]: Test 'test.proyecto_unl.not_null_my_second_dbt_model_id.151b76d778' (models/example/schema.yml) depends on a node named 'my_second_dbt_model' in package '' which was not found
+00:37:31  [WARNING]: Test 'test.proyecto_unl.unique_my_first_dbt_model_id.16e066b321' (models/example/schema.yml) depends on a node named 'my_first_dbt_model' in package '' which was not found
+00:37:31  [WARNING]: Test 'test.proyecto_unl.not_null_my_first_dbt_model_id.5fb22c2710' (models/example/schema.yml) depends on a node named 'my_first_dbt_model' in package '' which was not found
+00:37:31  [WARNING]: Configuration paths exist in your dbt_project.yml file which do not apply to any resources.
+There are 1 unused configuration paths:
+- models.proyecto_unl.example
+00:37:32  Found 2 seeds, 4 models, 2 sources, 425 macros
+00:37:32  
+00:37:32  Concurrency: 1 threads (target='dev')
+00:37:32  
+00:37:32  1 of 2 START seed file public.calidad_aire ..................................... [RUN]
+00:37:32  1 of 2 OK loaded seed file public.calidad_aire ................................. [INSERT 4 in 0.27s]
+00:37:33  2 of 2 START seed file public.datos_clima ...................................... [RUN]
+00:37:33  2 of 2 OK loaded seed file public.datos_clima .................................. [INSERT 4 in 0.25s]
+00:37:33  
+00:37:33  Finished running 2 seeds in 0 hours 0 minutes and 1.05 seconds (1.05s).
+00:37:33  
+00:37:33  Completed successfully
+00:37:33  
+00:37:33  Done. PASS=2 WARN=0 ERROR=0 SKIP=0 TOTAL=2
+[2026-03-21T00:37:35.291+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-21T00:37:35.321+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=dag_dbt_taller, task_id=sembrar_datosSS, execution_date=20260321T003720, start_date=20260321T003725, end_date=20260321T003735
+[2026-03-21T00:37:35.380+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-21T00:37:35.420+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
