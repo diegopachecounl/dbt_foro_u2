@@ -3656,3 +3656,66 @@
 [2026-03-21T04:58:01.289+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:58:01.289+0000] {dag.py:3036} INFO - Sync 1 DAGs
 [2026-03-21T04:58:01.311+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:58:01.310+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
 [2026-03-21T04:58:01.353+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.132 seconds
+[2026-03-21T04:58:31.516+0000] {processor.py:161} INFO - Started process (PID=2833) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:58:31.518+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T04:58:31.520+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:58:31.520+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:58:31.536+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:58:31.579+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:58:31.579+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T04:58:31.609+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:58:31.609+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T04:58:31.653+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.141 seconds
+[2026-03-21T04:59:01.839+0000] {processor.py:161} INFO - Started process (PID=2838) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:59:01.840+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T04:59:01.842+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:59:01.842+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:59:01.860+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:59:01.905+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:59:01.905+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T04:59:01.927+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:59:01.927+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T04:59:01.969+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.137 seconds
+[2026-03-21T04:59:32.032+0000] {processor.py:161} INFO - Started process (PID=2843) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:59:32.034+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T04:59:32.036+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:59:32.035+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:59:32.053+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T04:59:32.100+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:59:32.100+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T04:59:32.121+0000] {logging_mixin.py:188} INFO - [2026-03-21T04:59:32.120+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T04:59:32.156+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.130 seconds
+[2026-03-21T05:00:02.241+0000] {processor.py:161} INFO - Started process (PID=2848) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:00:02.243+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T05:00:02.246+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:00:02.245+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:00:02.265+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:00:02.310+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:00:02.310+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T05:00:02.330+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:00:02.330+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T05:00:02.366+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.132 seconds
+[2026-03-21T05:00:32.559+0000] {processor.py:161} INFO - Started process (PID=2853) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:00:32.560+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T05:00:32.563+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:00:32.562+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:00:32.586+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:00:32.629+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:00:32.629+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T05:00:32.653+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:00:32.653+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T05:00:32.690+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.137 seconds
+[2026-03-21T05:01:02.789+0000] {processor.py:161} INFO - Started process (PID=2858) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:01:02.791+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T05:01:02.793+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:01:02.793+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:01:02.811+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:01:02.871+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:01:02.870+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T05:01:02.897+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:01:02.897+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T05:01:02.937+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.154 seconds
+[2026-03-21T05:01:33.032+0000] {processor.py:161} INFO - Started process (PID=2863) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:01:33.036+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T05:01:33.040+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:01:33.038+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:01:33.081+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:01:33.149+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:01:33.149+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T05:01:33.177+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:01:33.176+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T05:01:33.213+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.199 seconds
+[2026-03-21T05:02:03.328+0000] {processor.py:161} INFO - Started process (PID=2868) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:02:03.330+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T05:02:03.333+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:02:03.332+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:02:03.350+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:02:03.398+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:02:03.398+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T05:02:03.422+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:02:03.422+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T05:02:03.467+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.144 seconds
+[2026-03-21T05:02:33.815+0000] {processor.py:161} INFO - Started process (PID=2873) to work on /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:02:33.817+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/dag_dbt_taller.py for tasks to queue
+[2026-03-21T05:02:33.821+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:02:33.820+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:02:33.849+0000] {processor.py:840} INFO - DAG(s) 'dag_dbt_taller' retrieved from /opt/airflow/dags/dag_dbt_taller.py
+[2026-03-21T05:02:33.920+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:02:33.920+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-03-21T05:02:33.965+0000] {logging_mixin.py:188} INFO - [2026-03-21T05:02:33.964+0000] {dag.py:3823} INFO - Setting next_dagrun for dag_dbt_taller to None, run_after=None
+[2026-03-21T05:02:34.016+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/dag_dbt_taller.py took 0.211 seconds
